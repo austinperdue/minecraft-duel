@@ -1,0 +1,70 @@
+# How long the target has to /duel accept
+request-timeout-seconds: 10
+
+# Pre-fight countdown before players can damage each other
+prefight-countdown-seconds: 5
+
+# Broadcast a random "shame" message if the target doesn't accept in time.
+shame:
+  enabled: true
+  messages:
+    - "{requester}: hey {target}, you scared?"
+    - "{target} said 'brb' and never came back. Classic."
+    - "{requester} waited. {target} did not."
+    - "{target} saw the duel invite and ALT+F4’d."
+    - "{target} fearing {requester}? Couldn’t be me."
+    - "{target} ducked the smoke from {requester}."
+    - "{requester} queued a duel. {target} queued excuses."
+    - "{target} declined by doing nothing. Bold strategy."
+
+    # Classic roasts
+    - "{target} saw {requester}'s duel request and said 'I gotta walk my fish'"
+    - "{target} dodged {requester} harder than Antonio Brown dodged team meetings"
+    - "{target} avoiding {requester} like Tom Brady avoids retirement"
+    - "{target} said 'one sec' then disappeared like my dad getting cigarettes"
+    - "{requester} wanted smoke. {target} brought a fire extinguisher"
+    - "{target} ducked {requester} so hard even Peyton Manning felt that fake handoff"
+    - "{target} saw the duel request and suddenly remembered he had 'errands'"
+
+    # Gaming references
+    - "{target}, let me guess, internet issues?"
+    - "{requester} is being a real James right now..."
+    - "{target} must not be able to crank 90s if they dodged {requester} like that"
+    - "Makes sense, we always knew {target} was a controller player"
+    - "{target} you main Light in The Finals, don't you?"
+    - "{requester} wanted to 1v1. {target} chose the spectator loadout"
+    - "{target} ghosted {requester} harder than my teammate who whiffs every aerial"
+
+    # Pop culture/general roasts
+    - "{target} dodged {requester} like it's child support payments"
+    - "{requester} sent the invite. {target} responded with 'my mom said no'"
+    - "{target} avoiding {requester} like vegetables and commitment"
+    - "{target} said 'bet' then proceeded to not bet"
+    - "{requester} wanted all the smoke. {target} brought an inhaler"
+    - "{target} ducked {requester} so hard NASA detected the trajectory"
+    - "{target} left {requester} hanging like a Windows update at 99%"
+    - "{target} saw the duel request and suddenly became lactose intolerant"
+    - "{requester} challenged {target}. {target}'s controller mysteriously 'died'"
+    - "{target} avoiding {requester} like it's a group project in college"
+
+    # NFL specific
+    - "{target} pulled a Calvin Johnson - retired early to avoid the hit"
+    - "{target} dodged {requester} like Eli Manning dodged that tackle in '07"
+    - "{requester} sent the challenge. {target} took a knee like Victory Formation"
+    - "{target} avoiding {requester} like the Lions avoid playoff success"
+    - "{target} saw {requester} and called timeout with 3 left on the clock"
+
+    # Rap culture inspired shame messages
+    - "{target} dodged {requester} like Drake dodges his ghostwriters' calls"
+    - "{target} avoiding {requester} like it's a Kendrick response track"
+    - "{target} ducked {requester} harder than Pusha T ducked... wait, never mind"
+    - "{requester} wanted beef. {target} went vegetarian real quick"
+    - "{target} saw the duel and said 'that's not very mindful, that's not very demure'"
+
+# Broadcast a random message when a duel ends with a winner
+win:
+  enabled: true
+  messages:
+    - "{winner} defeated {loser} in a duel!"
+    - "GG! {winner} wins vs {loser}."
+    - "{loser} has fallen. {winner} stands victorious."

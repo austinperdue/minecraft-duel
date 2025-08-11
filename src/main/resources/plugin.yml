@@ -1,0 +1,16 @@
+name: Duel
+version: 0.1.0
+main: com.austinperdue.duel.DuelPlugin
+api-version: '1.21'
+description: 1v1 duels with arenas and kits
+authors: [ austinperdue ]
+commands:
+  duel:
+    description: Challenge players to 1v1 duels
+    usage: |
+      /duel                - open duel menu
+      /duel accept         - open accept menu
+      /duel arena list     - list arenas (admin)
+      /duel arena create <name> [material] - create arena (admin)
+      /duel arena remove <name>            - remove arena (admin)
+      /duel arena setspawn <name>          - add a spawn at your location (admin)
