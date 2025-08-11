@@ -99,12 +99,12 @@ The plugin JAR will be created under:
 ```
 build/libs/*.jar
 ```
-Drop that file into your server’s plugins/ folder and restart.
+Drop that file into your server’s `plugins/` folder and restart.
 
 **Tip (IntelliJ IDEA): Open the project as a Gradle project, let it index, and use the built-in Gradle tool window: Tasks → build → build.**
 
 ## Project Structure (High-level)
-`com.austinperdue.duel.DuelPlugin` – Main plugin entry (commands + wiring).
+`DuelPlugin` – Main plugin entry (commands + wiring).
 
 `DuelManager` / `Duel` – Request handling, countdown, rules, snapshots, win flow.
 
